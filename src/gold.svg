@@ -1,0 +1,1 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720"><filter id="blur" x="-30%" width="160%" y="-30%" height="160%"><feGaussianBlur stdDeviation="14"/></filter><path filter="url(#blur)" fill="white" d="M610 -60H1270V790H40L130 535 510 454 606 258Z"/></svg>
