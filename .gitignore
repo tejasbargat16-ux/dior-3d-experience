@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.cache/
+.tools/
+/*.mp4
+
+/Dior-Tejas-Visuals.zip
